@@ -105,6 +105,16 @@ degree bound, a codegree bound and an exponential edge-count cap. It is derived
 via Ehard–Glock–Joos in that source development; it is not identified with the
 literal statement of the 1989 Pippenger–Spencer theorem.
 
+## Palomar registry / Registro Palomar
+
+The Lean formalization of this research note is registered in [Palomar](https://palomar-registry.org), a registry of Lean-verified results that rebuilds the sources, checks the stated theorems against a Mathlib-only challenge file and replays the proofs in independent kernels.
+
+| Work | Palomar | Lean source |
+|---|---|---|
+| Research note — Refined absorption | **Registered** as [PALOMAR-2026-10-29-000005](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-29-000005&version=1) (version 1, 29 October 2026) · [archived copy](https://github.com/PalomarArchive/jtraverso--refined-absorption-lean--6accc6d51192/tree/palomar/PALOMAR-2026-10-29-000005-v1/5bfe5c7346a7b245581152dccebe363e22f072b6) | [jtraverso/refined-absorption-lean @ 5bfe5c7](https://github.com/jtraverso/refined-absorption-lean/tree/5bfe5c7346a7b245581152dccebe363e22f072b6) |
+
+*En español:* la formalización en Lean de esta nota de investigación está registrada en Palomar como PALOMAR-2026-10-29-000005.
+
 ## Preservation and provenance
 
 All 300 returned Lean sources are retained. The immutable original archive and
